@@ -30,7 +30,7 @@ class Program
 
         Console.WriteLine("How much are you gaining per tick on that stat?");
         // Substitui virgulas por pontos para evitar erros de formatação
-        double rawGain = double.Parse(Console.ReadLine());
+        double rawGain = double.Parse(Console.ReadLine()!, CultureInfo.InvariantCulture);
 
         Console.WriteLine("Do you wish to calculate in Seconds, Minutes or Hours?");
         string inputTime = Console.ReadLine()?.Trim().ToLower() ?? "";
