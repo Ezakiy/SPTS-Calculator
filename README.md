@@ -17,3 +17,6 @@ A C# console application designed to calculate exact stat gains over a chosen pe
 ## Technologies Used
 - C# (.NET Console Application)
 - `System.Globalization` for culture-invariant number parsing
+
+## Upcoming Changes
+- More verifications and validations.
