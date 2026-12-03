@@ -6,6 +6,11 @@
     <RootNamespace>SPTS_Calculator</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <ApplicationIcon>New Project.ico</ApplicationIcon>
   </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="New Project.ico" />
+  </ItemGroup>
 
 </Project>

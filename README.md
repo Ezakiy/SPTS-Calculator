@@ -20,3 +20,4 @@ A C# console application designed to calculate exact stat gains over a chosen pe
 
 ## Upcoming Changes
 - More verifications and validations.
+- Icons added for more quality.

@@ -2,17 +2,23 @@
 
 class Program
 {
-    static void Main(string[] args)
+    static void InfoPanel()
+    {
+        const string helloUser = "Hello User";
+        Console.WriteLine("\n============= INFO PANEL =============");
+        Console.WriteLine($"{helloUser}");
+        Console.WriteLine("\nTo use this Calculator you must follow every instruction each option gives you.");
+        Console.WriteLine("\nEach calculation is precisely done or at least almost precisely...");
+        Console.WriteLine("\nThe Smarter Calculator allows you to write the texts \"M, B, T, Qa etc...\"");
+        Console.WriteLine("\nThe Default Calculator makes you write larger numbers, which can be pretty annoying for your situation...");
+        Console.Write("And it is also very restricted and limited.");
+        Console.WriteLine("\n========================================\n");
+    }
+
+    static void DefaultCalculator(double tickrateFS, double tickrateBT, double tickrateMS, double tickrateJF, double tickratePP, double newTickrate)
     {
         string[] timeSelection = { "seconds", "minutes", "hours" };
         string[] stats = { "FS", "BT", "MS", "JF", "PP" };
-
-        double tickrateFS = 0.72; // segundos de cada tick
-        double tickrateBT = 1.25;  
-        double tickrateMS = 2.0;
-        double tickrateJF = 1.5;
-        double tickratePP = 1.5;
-        double newTickrate = 0;
 
         Console.WriteLine("Which stat do you want to calculate? (FS, BT, MS, JF, PP):");
         string inputStat = Console.ReadLine()?.Trim().ToUpper() ?? "";
@@ -64,5 +70,56 @@ class Program
         double totalStat = rawGain * completedTicks;
 
         Console.WriteLine($"In {totalSeconds} seconds ({completedTicks:N0} ticks), you will have earned {totalStat:N0} {inputStat}!");
+    }
+    static void Main(string[] args)
+    {
+
+        double tickrateFS = 0.72; // segundos de cada tick
+        double tickrateBT = 1.25;
+        double tickrateMS = 2.0;
+        double tickrateJF = 1.5;
+        double tickratePP = 1.5;
+        double newTickrate = 0;
+
+        int userOption;
+        
+        Console.WriteLine("======== SPTS Calculator ========");
+        // List of the calculator Instructions
+        Console.WriteLine("\n1 - Smarter Calculation");
+        Console.WriteLine("2 - Default Calculation");
+        Console.WriteLine("3 - Info Panel");
+        Console.WriteLine("0 - Exit");
+        Console.Write("\nOption: ");
+        userOption = int.Parse(Console.ReadLine());
+
+        // Switch com user option
+        switch (userOption)
+        {
+            case 1:
+                Console.WriteLine("Smart Calculator is under development");
+                break;
+
+            case 2:
+                DefaultCalculator(tickrateFS, 
+                    tickrateBT, 
+                    tickrateMS, 
+                    tickrateJF, 
+                    tickratePP, 
+                    newTickrate);
+                break;
+
+            case 3:
+                InfoPanel();
+                break;
+
+            case 0:
+                Environment.Exit(0);
+                break;
+            default:
+                Console.WriteLine("Please insert the options avaiable");
+                break;
+        }
+
+        Console.ReadLine(); // Programa não fechar.
     }
 }
