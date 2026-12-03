@@ -20,4 +20,12 @@ A C# console application designed to calculate exact stat gains over a chosen pe
 
 ## Upcoming Changes
 - More verifications and validations.
-- Icons added for more quality.
+- Add Icons for more quality.
+- Smart Calculator.
+- Animated text in the Info Panel.
+
+
+## ChangeLog v2.0.0
+- **Introduction Message:** A simple message that says "SPTS Calculator" so you know that you have chosen the right APP.
+- **Menu System:** Menu that allows you to select 4 different options, each one of them providing different funcionalities.
+- **Informative Panel:** Panel that informs you how the application works.
