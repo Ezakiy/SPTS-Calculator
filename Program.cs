@@ -4,13 +4,13 @@ using System.Security.Cryptography.X509Certificates;
 class Program
 {
     const int statsSize = 5;
-    const int illionSize = 6;
+    const int illionSize = 9;
     const int arrayTimeSize = 3;
     // Read only Arrays
     static string[] stats = new string[statsSize] { "FS", "BT", "MS", "JF", "PP" };
     static double[] tickrates = new double[statsSize] { 0.72, 1.25, 2.0, 1.5, 1.5 }; // Seconds of each tick
-    static string[] illionSeries = new string[illionSize] { "B", "T", "QA", "QI", "SX", "SP" };
-    static double[] illionDouble = new double[illionSize] { 1e9, 1e12, 1e15, 1e18, 1e21, 1e24 }; // Billion, Trillion etc... equations...
+    static string[] illionSeries = new string[illionSize] { "B", "T", "QA", "QI", "SX", "SP", "OC", "NO", "DC" };
+    static double[] illionDouble = new double[illionSize] { 1e9, 1e12, 1e15, 1e18, 1e21, 1e24, 1e27, 1e30, 1e33 }; // Billion, Trillion etc... equations...
 
     static void InfoPanel()
     {
@@ -153,7 +153,7 @@ class Program
         illionLetterFound = illionSeries[finalIndex];
         double displayValue = totalStatGained / illionDouble[finalIndex];
 
-        Console.WriteLine($"\nEarned {displayValue:N0}{illionLetterFound} in {totalSeconds} seconds.");
+        Console.WriteLine($"\nEarned {displayValue:N0}{illionLetterFound} (raw: {totalStatGained:N0}){illionLetterFound} in {totalSeconds} seconds.");
     }
     static void DefaultCalculator(double newTickrate)
     {
